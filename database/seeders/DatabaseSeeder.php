@@ -250,5 +250,7 @@ Staff: build updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
